@@ -10,7 +10,7 @@
 |---|---|---|
 | onboard | Wawancara profil — Claude jadi kenal kamu | `/onboard` |
 | get-to-know-me | 3 pertanyaan sekali jalan, makin lama makin kenal | "tanya aku 3 hal" |
-| wiki | Knowledge base yang dirawat AI (LLM wiki) | "ingest this" · "tanya wiki" |
+| wiki | Knowledge base yang dirawat AI — pola "LLM Wiki"-nya Karpathy | "ingest this" · "tanya wiki" |
 | capture | Rapikan pikiran/file ke tempat yang benar | "capture this" |
 | gcal-manager | Event dari obrolan → Google Calendar | "masukin ke calendar" |
 | session-handoff | Ringkasan terstruktur akhir sesi | "session handoff" |
