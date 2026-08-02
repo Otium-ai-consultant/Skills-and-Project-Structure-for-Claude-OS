@@ -45,7 +45,7 @@ Memory hidup di folder-folder ini (BUKAN folder `memory/` generik):
 
 ## G · Aturan kerja untuk Claude (project-specific)
 
-**Skill yang terpasang** (di `~/.claude/skills/`, aktif di semua sesi): `onboard` · `get-to-know-me` · `wiki` · `capture` · `gcal-manager` · `session-handoff` · `copywriter` · `humanizer` · `house-style` · `level-up` · `skill-creator`. Saat permintaan user cocok dengan trigger salah satu skill, pakai skill itu.
+**Skill yang terpasang** (di `~/.claude/skills/` global, ATAU `.claude/skills/` di folder ini kalau install global tidak memungkinkan): `onboard` · `get-to-know-me` · `wiki` · `capture` · `gcal-manager` · `session-handoff` · `copywriter` · `humanizer` · `house-style` · `level-up` · `skill-creator`. Saat permintaan user cocok dengan trigger salah satu skill, pakai skill itu. Kalau skill tidak menyala atau ada kendala lain, baca `TROUBLESHOOTING.md` di repo paketnya (github.com/Otium-ai-consultant/Skills-and-Project-Structure-for-Claude-OS).
 
 **Setiap sesi dimulai:**
 

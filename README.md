@@ -38,6 +38,12 @@ lanjut. Kalau ada error, jelaskan dengan bahasa sederhana dan pandu aku.
 2. Copy SEMUA folder dari skills/ di repo itu ke ~/.claude/skills/
    Kalau ada skill dengan nama sama yang sudah ada, tanya aku dulu
    sebelum menimpa.
+   PREVENTIF: kalau ~/.claude/skills/ tidak bisa ditulis (permission
+   denied, folder tidak bisa dibuat, atau akses global dibatasi),
+   JANGAN berhenti — pasang ke level project saja: buat .claude/skills/
+   di dalam folder ini dan copy semua skill ke situ. Beri tahu aku
+   lokasi mana yang akhirnya dipakai dan konsekuensinya (project-level =
+   skill hanya aktif di folder ini).
 
 3. Bangun struktur memory di folder ini dari templates/ repo itu —
    HANYA yang belum ada (jangan timpa data): wiki/ · sessions/ ·
@@ -55,8 +61,11 @@ lanjut. Kalau ada error, jelaskan dengan bahasa sederhana dan pandu aku.
 6. Hapus folder clone sementara, lalu jalankan /onboard supaya kamu
    kenal aku.
 
-7. Tutup dengan checklist: 11 skill terpasang ✓ · struktur folder ada ✓ ·
-   CLAUDE.md baru + backup ✓ · /onboard selesai ✓
+7. Tutup dengan checklist: 11 skill terpasang (sebutkan lokasinya) ✓ ·
+   struktur folder ada ✓ · CLAUDE.md baru + backup ✓ · /onboard selesai ✓
+
+Kalau ada langkah yang macet: baca TROUBLESHOOTING.md di repo ini —
+cocokkan gejalanya, jalankan solusinya, baru lanjut.
 ```
 
 Punya file **zip**-nya (bukan git)? Taruh zip di folder Claude OS-mu dan ganti langkah 1 dengan: "Unzip file zip paket ini ke folder sementara."
