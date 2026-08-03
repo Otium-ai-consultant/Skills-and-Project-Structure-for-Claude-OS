@@ -28,49 +28,32 @@
 2. Salin seluruh prompt di bawah, tempel ke chat Claude, Enter, ikuti percakapannya.
 
 ```text
-Halo Claude. Install paket "Skills and Project Structure for Claude OS" dari
-OTIUM ke folder Claude OS ini. Kerjakan satu langkah, tunggu hasilnya, baru
-lanjut. Kalau ada error, jelaskan dengan bahasa sederhana dan pandu aku.
+Claude: install the OTIUM "Skills and Project Structure for Claude OS" pack
+into this Claude OS folder. Execute step by step, verify each step before
+the next. On any error, explain in plain language and guide the fix.
 
-1. Clone repo ini ke folder sementara (jangan di dalam folder ini):
+1. Clone to a temp folder OUTSIDE this one:
    https://github.com/Otium-ai-consultant/Skills-and-Project-Structure-for-Claude-OS.git
+2. Copy every folder from its skills/ into ~/.claude/skills/. Ask before
+   overwriting same-name skills. If ~/.claude/skills/ is not writable,
+   fall back to .claude/skills/ inside this folder and report which
+   location you used.
+3. From its templates/, create only what is missing here (never overwrite
+   existing data): wiki/, sessions/, decisions/, inbox/, tasks/todo.md,
+   about-me.md (from about-me.example.md).
+4. Rename the current CLAUDE.md to CLAUDE-jack-original.md, install
+   templates/CLAUDE.md as the new CLAUDE.md, ask for my name, fill
+   {{NAMA KAMU}} and today's date.
+5. Run claude mcp list; if an obsidian server exists, test it. If not,
+   note it is optional.
+6. Delete the temp clone, then run /onboard.
+7. Close with a checklist: 11 skills installed (state location), memory
+   structure in place, new CLAUDE.md + backup, /onboard done.
 
-2. Copy SEMUA folder dari skills/ di repo itu ke ~/.claude/skills/
-   Kalau ada skill dengan nama sama yang sudah ada, tanya aku dulu
-   sebelum menimpa.
-   PREVENTIF: kalau ~/.claude/skills/ tidak bisa ditulis (permission
-   denied, folder tidak bisa dibuat, atau akses global dibatasi),
-   JANGAN berhenti — pasang ke level project saja: buat .claude/skills/
-   di dalam folder ini dan copy semua skill ke situ. Beri tahu aku
-   lokasi mana yang akhirnya dipakai dan konsekuensinya (project-level =
-   skill hanya aktif di folder ini).
-
-3. Bangun struktur memory di folder ini dari templates/ repo itu —
-   HANYA yang belum ada (jangan timpa data): wiki/ · sessions/ ·
-   decisions/ · inbox/ · tasks/todo.md · about-me.md (dari
-   about-me.example.md).
-
-4. CLAUDE.md: rename CLAUDE.md yang sekarang jadi CLAUDE-jack-original.md,
-   lalu pasang templates/CLAUDE.md sebagai CLAUDE.md baru. Tanya namaku,
-   isi placeholder {{NAMA KAMU}} dan tanggal hari ini.
-
-5. Cek Obsidian: jalankan claude mcp list. Kalau ada server obsidian,
-   tes koneksinya. Kalau tidak ada, cukup beri tahu aku bahwa itu opsional
-   dan bisa dipasang nanti.
-
-6. Hapus folder clone sementara, lalu jalankan /onboard supaya kamu
-   kenal aku.
-
-7. Tutup dengan checklist: 11 skill terpasang (sebutkan lokasinya) ✓ ·
-   struktur folder ada ✓ · CLAUDE.md baru + backup ✓ · /onboard selesai ✓
-
-Kalau ada langkah yang macet: baca TROUBLESHOOTING.md di repo ini —
-cocokkan gejalanya, jalankan solusinya, baru lanjut.
-
-Kalau aku (user) kelihatan bingung di langkah mana pun, tunjukkan panduan
-lengkap bergambar di OTIUM Training Hub:
+If a step gets stuck: read TROUBLESHOOTING.md in the repo, apply the fix,
+then continue. If I seem confused at any point, show me the full guide at
 https://fluorescent-gondola-b49.notion.site/OTIUM-Training-Hub-3b1dfe0c142481318099d31486276891
-(bagian Panduan Install nomor 5)
+(Panduan Install no. 5).
 ```
 
 Punya file **zip**-nya (bukan git)? Taruh zip di folder Claude OS-mu dan ganti langkah 1 dengan: "Unzip file zip paket ini ke folder sementara."
