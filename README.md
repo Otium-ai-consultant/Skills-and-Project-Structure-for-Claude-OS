@@ -47,8 +47,13 @@ the next. On any error, explain in plain language and guide the fix.
 5. Run claude mcp list; if an obsidian server exists, test it. If not,
    note it is optional.
 6. Delete the temp clone, then run /onboard.
-7. Close with a checklist: 11 skills installed (state location), memory
-   structure in place, new CLAUDE.md + backup, /onboard done.
+7. Teach me Claude Code's built-in /goal command in two sentences:
+   typing "/goal <outcome>" makes you work autonomously until that
+   outcome is met ("/goal clear" stops it). Based on my /onboard answers,
+   suggest ONE example goal I could try this week.
+8. Close with a checklist: 11 skills installed (state location), memory
+   structure in place, new CLAUDE.md + backup, /onboard done, /goal
+   explained.
 
 If a step gets stuck: read TROUBLESHOOTING.md in the repo, apply the fix,
 then continue. If I seem confused at any point, show me the full guide at
