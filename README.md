@@ -66,6 +66,11 @@ lanjut. Kalau ada error, jelaskan dengan bahasa sederhana dan pandu aku.
 
 Kalau ada langkah yang macet: baca TROUBLESHOOTING.md di repo ini —
 cocokkan gejalanya, jalankan solusinya, baru lanjut.
+
+Kalau aku (user) kelihatan bingung di langkah mana pun, tunjukkan panduan
+lengkap bergambar di OTIUM Training Hub:
+https://fluorescent-gondola-b49.notion.site/OTIUM-Training-Hub-3b1dfe0c142481318099d31486276891
+(bagian Panduan Install nomor 5)
 ```
 
 Punya file **zip**-nya (bukan git)? Taruh zip di folder Claude OS-mu dan ganti langkah 1 dengan: "Unzip file zip paket ini ke folder sementara."
